@@ -1,4 +1,4 @@
-# Welcome to the Upper Canada College RobotC wiki!
+# Welcome to the UCC Robotics RobotC wiki!
 
 ### Check the other pages for simple step-by-step guides on how to use the RobotC 4x programming software!
 
