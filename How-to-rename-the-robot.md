@@ -1,6 +1,6 @@
 # How to rename the VEX Cortex
 
-**Fun Fact: The most common causes of an unnamed cortex are firmware updates and mysterious dark forces. **
+**Fun Fact: The most common causes of an unnamed cortex are firmware updates and mysterious dark forces.**
 
 1. Click the "Robot" button from the top of the window. 
 1. Select the "Advanced Tools" option from the menu. 
