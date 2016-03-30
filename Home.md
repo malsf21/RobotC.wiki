@@ -4,4 +4,4 @@
 
 **These guides are based off of RobotC 4.50 (F/W: 10.50) Build Date: September 1st 2015**
 
-Use Graphical RobotC at your own risk and judgement
+Use Graphical RobotC at your own risk and judgement _(Don't use Graphical RobotC)_
