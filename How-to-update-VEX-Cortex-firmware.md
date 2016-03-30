@@ -1,13 +1,13 @@
 If you are presented with a message similar to "Update Cortex Firmware" and you are unable to solve the problem you have come to the right place!
 
-Connect the orange USB to USB cable from the robot to the programming laptop.
-Open the RobotC program development environment. (The files you have open do not matter. This operation can be preformed from the start page.)
-Select the "Robot" button located between the "View" and "Window" buttons in the top bar of the window.
-Mouse over the "Download Firmware" option. 
-Mouse over the "Manually Update Firmware" option. 
-Mouse over the Master CPU Firmware option.
-Restrain the robot by immobilizing the wheels.
-Select the Standard File(CORTEX_VX_XX.BIN)
-The Bootloader menu should open, erase the current cortex firmware and then re-upload the new version. The robot may move during this time. 
-The firmware should be successfully updated. If problems persist, repeat steps 
+1. Connect the orange USB to USB cable from the robot to the programming laptop.
+1. Open the RobotC program development environment. (The files you have open do not matter. This operation can be preformed from the start page.)
+1. Select the "Robot" button located between the "View" and "Window" buttons in the top bar of the window.
+1. Mouse over the "Download Firmware" option. 
+1. Mouse over the "Manually Update Firmware" option. 
+1. Mouse over the Master CPU Firmware option.
+1. Restrain the robot by immobilizing the wheels.
+1. Select the Standard File(CORTEX_VX_XX.BIN)
+1. The Bootloader menu should open, erase the current cortex firmware and then re-upload the new version. The robot may move during this time. 
+1. The firmware should be successfully updated. If problems persist, repeat steps 
  
